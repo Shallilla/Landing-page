@@ -1,0 +1,17 @@
+#block1{
+    background-color:#1F2937 ;
+    color: white;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+#header{
+    
+    display: flex;
+    flex-direction: row;
+    
+
+}
+span {
+    align-self: flex-start;
+}
